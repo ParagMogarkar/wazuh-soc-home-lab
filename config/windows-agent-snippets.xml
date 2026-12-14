@@ -1,0 +1,10 @@
+<!-- Reference snippet only. Merge into existing ossec.conf, do not overwrite. -->
+<ossec_config>
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+  <syscheck>
+    <directories realtime="yes">C:\SOC-Lab</directories>
+  </syscheck>
+</ossec_config>

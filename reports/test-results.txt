@@ -1,0 +1,23 @@
+test_agent_snippet (test_config.ConfigurationTests.test_agent_snippet) ... ok
+test_powershell_pattern (test_config.ConfigurationTests.test_powershell_pattern) ... ok
+test_rule_ids_and_references (test_config.ConfigurationTests.test_rule_ids_and_references) ... ok
+test_all_scenarios (test_soc.DetectionTests.test_all_scenarios) ... ok
+test_benign_service_event (test_soc.DetectionTests.test_benign_service_event) ... ok
+test_dedup_and_sort (test_soc.DetectionTests.test_dedup_and_sort) ... ok
+test_expired_window (test_soc.DetectionTests.test_expired_window) ... ok
+test_four_failures (test_soc.DetectionTests.test_four_failures) ... ok
+test_indexer_hit (test_soc.DetectionTests.test_indexer_hit) ... ok
+test_invalid_threshold (test_soc.DetectionTests.test_invalid_threshold) ... ok
+test_isolate_accounts (test_soc.DetectionTests.test_isolate_accounts) ... ok
+test_isolate_agents (test_soc.DetectionTests.test_isolate_agents) ... ok
+test_isolate_ips (test_soc.DetectionTests.test_isolate_ips) ... ok
+test_non_powershell_process (test_soc.DetectionTests.test_non_powershell_process) ... ok
+test_success_without_burst (test_soc.DetectionTests.test_success_without_burst) ... ok
+test_timezone_required (test_soc.DetectionTests.test_timezone_required) ... ok
+test_unknown_ip (test_soc.DetectionTests.test_unknown_ip) ... ok
+test_wrong_channel (test_soc.DetectionTests.test_wrong_channel) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.005s
+
+OK

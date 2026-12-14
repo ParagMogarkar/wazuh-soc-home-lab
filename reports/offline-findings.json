@@ -1,0 +1,123 @@
+[
+  {
+    "rule": "AUTH-01",
+    "severity": "medium",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "lab-user",
+    "source_ip": "192.0.2.10",
+    "path": "",
+    "time": "2026-01-01T10:00:05+00:00",
+    "evidence": [
+      "TEST-001",
+      "TEST-002",
+      "TEST-003",
+      "TEST-004",
+      "TEST-005"
+    ],
+    "mitre_hypothesis": "T1110"
+  },
+  {
+    "rule": "AUTH-02",
+    "severity": "high",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "lab-user",
+    "source_ip": "192.0.2.10",
+    "path": "",
+    "time": "2026-01-01T10:00:06+00:00",
+    "evidence": [
+      "TEST-001",
+      "TEST-002",
+      "TEST-003",
+      "TEST-004",
+      "TEST-005",
+      "TEST-006"
+    ],
+    "mitre_hypothesis": "T1110 / T1078"
+  },
+  {
+    "rule": "PROC-01",
+    "severity": "info",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "lab-user",
+    "source_ip": "192.0.2.10",
+    "path": "",
+    "time": "2026-01-01T10:00:07+00:00",
+    "evidence": [
+      "TEST-007"
+    ],
+    "mitre_hypothesis": "T1059.001"
+  },
+  {
+    "rule": "ACCT-01",
+    "severity": "medium",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "lab-user",
+    "source_ip": "192.0.2.10",
+    "path": "",
+    "time": "2026-01-01T10:00:08+00:00",
+    "evidence": [
+      "TEST-008"
+    ],
+    "mitre_hypothesis": "T1136"
+  },
+  {
+    "rule": "AUDIT-01",
+    "severity": "high",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "lab-user",
+    "source_ip": "192.0.2.10",
+    "path": "",
+    "time": "2026-01-01T10:00:09+00:00",
+    "evidence": [
+      "TEST-009"
+    ],
+    "mitre_hypothesis": "T1070.001"
+  },
+  {
+    "rule": "FIM-ADDED",
+    "severity": "info",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "",
+    "source_ip": "",
+    "path": "C:\\SOC-Lab\\test.txt",
+    "time": "2026-01-01T10:00:10+00:00",
+    "evidence": [
+      "TEST-010"
+    ],
+    "mitre_hypothesis": null
+  },
+  {
+    "rule": "FIM-MODIFIED",
+    "severity": "info",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "",
+    "source_ip": "",
+    "path": "C:\\SOC-Lab\\test.txt",
+    "time": "2026-01-01T10:00:11+00:00",
+    "evidence": [
+      "TEST-011"
+    ],
+    "mitre_hypothesis": null
+  },
+  {
+    "rule": "FIM-DELETED",
+    "severity": "info",
+    "agent": "002",
+    "host": "example-endpoint",
+    "account": "",
+    "source_ip": "",
+    "path": "C:\\SOC-Lab\\test.txt",
+    "time": "2026-01-01T10:00:12+00:00",
+    "evidence": [
+      "TEST-012"
+    ],
+    "mitre_hypothesis": null
+  }
+]
