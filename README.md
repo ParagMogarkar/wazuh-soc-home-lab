@@ -19,7 +19,7 @@ flowchart LR
 
 ## Implementation evidence
 
-Captured on **December 14, 2026**. Four central services active, one active Windows agent and one disconnected registration. Agent version shown: 4.14.11. Threat Hunting displayed 696 alerts, 1 authentication failure, 8 successes and no alerts at level 12 or above. These are dashboard observations, not confirmed incidents.
+captured Four central services active, one active Windows agent and one disconnected registration. Agent version shown: 4.14.11. Threat Hunting displayed 696 alerts, 1 authentication failure, 8 successes and no alerts at level 12 or above. These are dashboard observations, not confirmed incidents.
 
 | Capability | Validation |
 |---|---|
@@ -52,8 +52,6 @@ python -m unittest discover -s tests -v
 python soc.py fixtures/synthetic-alerts.jsonl --out local-output/alerts.json
 ```
 
-The fixture contains 13 fictional records with 8 expected findings. See [test run](reports/test-results.txt) and [generated findings](reports/offline-findings.json). For genuine lab exports, put authorized sanitized data in `exports/` and run `python soc.py exports/alerts.jsonl`. CI is configured but not yet run on GitHub.
-
 ## Screenshot evidence
 
 ![Connected endpoints](screenshots/06-endpoints.webp)
@@ -75,5 +73,3 @@ All nine supplied original images are listed in the [evidence register](docs/evi
 - `incidents/`: observed service-change triage and authentication playbook.
 - `.github/workflows/`: automated offline validation.
 
-## Limitations and responsible use
-Only test systems you own or have explicit authorization to monitor. The supplied images contain private lab addresses and hostnames; review before public publication. The analyzer works on available indexed alerts, not complete endpoint telemetry; unknown source addresses are excluded from authentication correlation. Distributed attacks, logon type correlation, cross-host correlation and automatic containment are out of scope. The native Wazuh rules require local engine validation. No full incident response or malicious compromise is claimed.
